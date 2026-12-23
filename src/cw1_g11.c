@@ -57,7 +57,29 @@ int main(void)
     //extensions: net price per kg
     int netPerKg;
 
-
+    //Validation 
+    printf("Enter Grade (1 or 2): ");
+    scanf("%d", &grade);
+    if (grade != 1 && grade != 2){
+    	printf("INVALID GRADE: %d. Grade must be 1 or 2. \n", grade);
+    	return 0;
+	}
+	
+	printf("Enter Quantity in Kg (100 t0  50000): ");
+	scanf("%d", &quantity);
+	if (quantity < MINIMUM_QUANTITY || quantity > MAXIMUM_QUANTITY){
+		printf("INVALID QUANTITY: %d kg. Quantity must be 100 to 50000 kg. \n", quantity);
+		return 0;
+	}
+	
+	printf("Enter Zone (1, 2 or 3): ");
+	scanf("%d", &zone);
+	if (zone < 1|| zone > 3){
+		printf("INVALID ZONE: %d. Zone must be 1, 2 or 3. \n", zone);
+		return 0;
+	}
+	
+	return 0; 
 
 
 }
