@@ -1,0 +1,21 @@
+CONTIBUTION STATEMENT - ICT1202 COURSEWORK ONE 
+Group: G11
+Name: MUBIRU ROBERT
+Reg No: VU-BIT-2607-2539-DAY
+Role: Pseudocode
+
+
+subfolder : design
+
+
+what I Did:
+
+Added a pseudocode for the project
+
+
+test done:
+
+
+
+
+
