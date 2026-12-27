@@ -128,6 +128,85 @@ int main(void)
 
 
     // 3. Bulk bonus band (we use else-if ladder)
+    if(quantity >= BAND3_START)
+    {
+        bonusPerKg = BONUS_BAND3;
+        bandFrom = BAND3_START;
+        bandTo = MAXIMUM_QUANTITY;
+    }
+    else if(quantity >= BAND2_START)
+    {
+        bonusPerKg = BONUS_BAND2;
+        bandFrom = BAND2_START;
+        bandTo = BAND3_START - 1;
+    }
+    else
+    {
+        bonusPerKg = BONUS_BAND1;
+        bandFrom = MINIMUM_QUANTITY;
+        bandTo = BAND2_START - 1;
+    }
+
+
+    // 4. Calculations - all are in shillings
+    gradeValue = quantity * pricePerKg;
+    bulkBonus = quantity * bonusPerKg;
+    transportDeduction = quantity * deductPerKg;
+    amountPaid = gradeValue + bulkBonus - transportDeduction;
+    netPerKg = pricePerKg + bonusPerKg - deductPerKg;
+
+
+    // 5. Print the Slip
+    printf("\n-----------------------------------------------------------\n");
+    printf("                     MAIZE PAYMENT SLIP\n");
+    printf("-------------------------------------------------------------\n");
+    printf("%-20s Grade %d (UGX %d per kg)\n", "Maize grade:", grade, pricePerKg);
+    printf("%-20s %d kg\n", "Quantity:", quantity);
+    printf("%-20s Quantity %d (%d to %d kg)\n", "Quantity band:", quantity, bandFrom, bandTo);
+    printf("%-20s Zone %d\n", "Distance zone:", zone);
+    printf("-------------------------------------------------------------\n\n");
+
+    printf("%-20s  (%d kg x %d)\n", "Quantity x Price per grade", quantity, pricePerKg);
+    printf("%-20s UGX %d\n\n", "Value at grade price", gradeValue);
+
+    printf("%-20s  (%d kg x %d)\n", "Quantity x Bonus per kg", quantity, bonusPerKg);
+    printf("%-20s UGX %d\n\n", "Bulk bonus (+)", bulkBonus);
+
+    printf("%-20s   (%d kg x %d)\n", "", quantity, deductPerKg);
+    printf("%-20s UGX %d\n", "Transport deduction ", transportDeduction);
+
+    printf("\n-----------------------------------------------------------\n");
+    printf("%-20s UGX %d\n", "AMOUNT PAID", amountPaid);
+    printf("-------------------------------------------------------------\n\n");
+
+    //Extension 1: net price per kg summary line
+    printf("%-20s   (%d + %d - %d)\n", "Price per kg + Bonus - Transport", pricePerKg, bonusPerKg, deductPerKg);
+    printf("%-20s UGX %d\n\n", "Net price per Kg", netPerKg);
+
+    //Extension 2: tip showing how far the farmer is from he next bonus band
+    if(quantity < BAND2_START)
+    {
+        printf("\nTip: deliver %d kg more (%d kg in total) to earn a \n", BAND2_START - quantity, BAND2_START);
+        printf("    bulk bonus of UGX %d per kg\n", BONUS_BAND2);
+    }
+    else if(quantity < BAND3_START)
+    {
+        printf("\nTip: deliver %d kg more (%d kg in total) to raise the \n", BAND3_START - quantity, BAND3_START);
+        printf("    bulk bonus of UGX %d per kg\n", BONUS_BAND3);
+    }
+    else
+    {
+        printf("\nThis delivery earns the highest bulk bonus.\n");
+    }
+
+    /* Extension 3: large payments must be approved by the manager */
+    if (amountPaid >= APPROVAL_LIMIT) {
+        printf("\nAPPROVAL NEEDED: payments of UGX %d or more\n", APPROVAL_LIMIT);
+        printf("must also be signed by the cooperative manager.\n");
+    }
+
+    printf("\nThank you for selling to %s.\n", BUSINESS_NAME);
+    printf("Farmer's signature: ____________   Clerk: ____________\n");
 
 
 	return 0;
