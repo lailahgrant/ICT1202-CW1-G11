@@ -1,0 +1,20 @@
+CONTRIBUTION STATEMENT - ICT1202 COURSEWORK ONE
+Group: G11
+Name: [SSEMANDA EMMANUEL]
+Reg No: [VU-BSF-2607-3940-DAY]
+Role: Input Validation
+
+Files Changed:
+- src/cw1_g11.c
+
+What I Did:
+1. Added validation for Grade - must be 1 or 2 only. If wrong, prints INVALID GRADE with the wrong value and stops without printing a slip.
+2. Added validation for Quantity - must be 100 to 50000 kg only. If wrong, prints INVALID QUANTITY with the wrong value and stops without printing a slip.
+3. Added validation for Zone - must be 1, 2 or 3 only. If wrong, prints INVALID ZONE with the wrong value and stops without printing a slip.
+
+Testing Done:
+- Tested Grade 3 -> rejected correctly
+- Tested Quantity 50 -> rejected correctly
+- Tested Quantity 60000 -> rejected correctly
+- Tested Zone 4 -> rejected correctly
+- Tested Grade 1, Quantity 1000, Zone 2 -> accepted correctly

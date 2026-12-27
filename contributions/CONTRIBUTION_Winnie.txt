@@ -1,0 +1,78 @@
+
+
+ICT1202 COURSEWORK 1 - GROUP 11
+CASE 26: MAIZE BUYING SYSTEM
+PROBLEM ANALYSIS
+By: Winnie
+
+1. PROBLEM STATEMENT
+
+A produce buyer buys maize from farmers. We need a program
+that calculates how much money to pay a farmer for one
+delivery of maize. The payment depends on the grade of
+maize, the quantity in kg, and the distance zone the
+farmer came from.
+
+2. INPUT, PROCESS AND OUTPUT TABLE
+
++-------------------------------+----------------------------------------------------------+-------------------------------+
+| INPUT                         | PROCESS                                                  | OUTPUT                        |
++-------------------------------+----------------------------------------------------------+-------------------------------+
+Maize Grade: 1 or 2.	           Validate the grade, quantity and distance zone.	           Value at grade price
+		                                                                                         = Total Cost
++-------------------------------+----------------------------------------------------------+-------------------------------+
+Quantity: whole number	         Select the grade price and calculate the value.	            Bulk bonus
+from 100 to 50,000 kg.		                                                                   = Total Bonus
++-------------------------------+----------------------------------------------------------+-------------------------------+
+| Distance Zone: 1, 2 or 3.       Select the bulk bonus rate and calculate the bonus.        Transport deduction           
++-------------------------------+----------------------------------------------------------+-------------------------------+
+	                                Select the transport rate and calculate	Amount paid
+	                                the deduction.	                                           = Amount Payable
++-------------------------------+----------------------------------------------------------+-------------------------------+
+	                                Calculate: Amount Payable = Total Cost +	
+	                                Total Bonus - Transport Deduction.	
++-------------------------------+----------------------------------------------------------+-------------------------------+
+                                  All money is in UGX.                                     |                               |
++-------------------------------+----------------------------------------------------------+-------------------------------+
+	                                If an input is invalid, display a rejection	
+	                                message and do not print a slip.	
++-------------------------------+----------------------------------------------------------+-------------------------------+
+
+RULES + FORMULA
+
+a) Total Cost = Value at Grade Price:
+Grade 1 = 1,100 UGX per kg
+Grade 2 = 900 UGX per kg
+Total Cost = Quantity x Grade Price
+
+b) Total Bonus - Bulk Bonus based on Quantity:
+100 to 999 kg = 0 UGX per kg
+1,000 to 4,999 kg = 50 UGX per kg
+5,000 to 50,000 kg = 100 UGX per kg
+Total Bonus = Quantity x Bonus per kg
+
+c) Transport Deduction - based on Distance Zone:
+Zone 1 (up to 10 km) = 0 UGX per kg
+Zone 2 (11 to 30 km) = 20 UGX per kg
+Zone 3 (over 30 km) = 40 UGX per kg
+Transport Deduction = Quantity x Deduction per kg
+
+d) Final Formula:
+Amount Payable = Total Cost + Total Bonus - Transport Deduction
+
+3. ERRORS AND VALIDATION
+
+If any input is invalid, DO NOT print a slip or total.
+Show a rejection message that names the wrong input.
+
+- If Grade is not 1 or 2: "Rejected: Maize grade must be 1 or 2. No slip is printed."
+- If Quantity is below 100 or above 50,000: "Rejected: Quantity must be a whole number from 100 to 50,000 kg. No slip is printed."
+- If Zone is not 1, 2 or 3: "Rejected: Distance zone must be 1, 2 or 3. No slip is printed."
+
+EXAMPLE OF A CORRECT DELIVERY
+
+Grade 1, 1,200 kg, Zone 2
+Total Cost = 1,200 x 1,100 = 1,320,000 UGX
+Total Bonus = 1,200 x 50 = 60,000 UGX
+Transport Deduction = 1,200 x 20 = 24,000 UGX
+Amount Payable = 1,320,000 + 60,000 - 24,000 = 1,356,000 UGX
