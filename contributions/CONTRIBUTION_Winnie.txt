@@ -9,5 +9,6 @@ subfolder :
 what I Did:
 
 Discovered and identified the problem for the project
+And drawing the table for the input, process and output 
 
 test done
