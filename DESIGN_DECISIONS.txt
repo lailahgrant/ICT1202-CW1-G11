@@ -1,0 +1,39 @@
+DESIGN DECISIONS - Case 26, Version B: Produce Buying (Maize)
+ICT 1202 Coursework One - Group 11
+
+Decision 1: How to store money amounts and quantities
+We chose: int, in whole shillings and whole kilograms
+Why: UGX has no cents and every rate is a whole number of shillings per kg, so every result is a whole number. The largest amount on the sheet (58,000,000) fits easily in an int, and int avoids rounding errors on the slip.
+
+Decision 2: How to store the rates and limits
+We chose: #define named constants at the top of the file (GRADE1_PRICE, BONUS_BAND2, DEDUCT_ZONE3, MIN_QTY, BAND2_START, ...)
+Why: If the cooperative changes a price next season, it is changed in one place. 
+
+Decision 3: How to choose the price for the maize grade
+We chose: a switch on grade (case 1, case 2, default)
+We also considered: an if / else-if ladder
+Why: grade is a fixed code, not a range. Switch shows the list of valid codes clearly, and default catches every unknown code (such as 3 in test row 8) in one place.
+
+Decision 4: How to choose the bulk bonus band
+We chose: an else-if ladder testing quantity >= 5000 first, then >= 1000, else no bonus
+We also considered: a switch, or three separate if statements with && on both edges
+Why: the bonus depends on a range of kilograms, and switch cannot test ranges.
+Testing the highest band first means the first true test wins, so we only need the lower edge of each band. Quantity is already checked to be 100 to 50,000, so the top band's upper limit is already guaranteed. Boundaries 999/1000 and 4999/5000 
+
+Decision 5: How to choose the transport deduction
+We chose: a switch on zone (case 1, 2, 3, default)
+We also considered: asking for the distance in km and using a ladder
+Why: the test-data sheet asks for the zone code, not the km, so zone is a fixed code. switch matches the input the clerk types.
+
+Decision 6: When to check input
+We chose: check each value straight after reading it, and end with return 1 at the first wrong value
+Why: the clerk sees the problem at once and is not asked for more values that will be thrown away. Checking scanf(...) != 1 also catches letters such as "abc", so the program never uses a value that was not read. No slip or total is printed.
+
+Decision 7: How to line up the slip
+We chose: printf with a fixed label width (%-20s) 
+We also considered: spaces typed by hand inside each label
+Why: Fixed widths keep the column straight for every amount from 0 up to 58,000,000.
+
+Decision 8: Which extensions to add
+We chose: (1) a net price per kg line, (2) a tip showing how many more kg reach the next bonus band, (3) an approval line for payments of UGX 5,000,000 or more
+Why: the net price per kg lets the farmer compare buyers quickly; the tip encourages larger deliveries, which the cooperative wants; the approval line protects the cooperative's cash on big payments. 
