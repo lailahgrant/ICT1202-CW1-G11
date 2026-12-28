@@ -1,0 +1,10 @@
+MY CONTRIBUTION TO CW11
+
+Name: KAYEMBA JONATHAN FAVOUR
+Student REG NO: VU-BSF-2607-4788-DAY
+Course: ICT1202-CW1-G11
+
+My work
+
+I created the flowchart for the Maize production . The flowchart shows the steps the program follows and the decisions it makes. It helped present the program logic visually.
+
