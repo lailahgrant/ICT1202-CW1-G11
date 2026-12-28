@@ -1,0 +1,11 @@
+CONTRIBUTION STATEMENT - 1203 ST PROGRAMMING FUNDAMENTALS
+
+GROUP: 		G11
+NAME: 		ENYASU GODFREY
+REG No.: 	VU-BCD-2607-2956-DAY
+ROLE: 		FLOWCHART AND PROGRAM TESTING
+
+CONTRIBUTION: 
+Designed the initial flowchart and worked hand in hand with KAYEMBA JOHNATHAN to come up with the final flowchart.
+Was also involved in making of the problem analysis giving my input thus contributing to the production of the final problem statement.
+I also contributed in testing of the program. Critiquing areas that needed some changes which heloed in designing the final program.
