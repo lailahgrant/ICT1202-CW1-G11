@@ -65,6 +65,7 @@ int main(void)
     printf(" %s\n", PROGRAM_NAME);
     printf(" %s\n", BUSINESS_NAME);
     printf(" %s\n", GROUP_NAME);
+    printf("========================================================\n\n");
 
 
     // 2. Input
@@ -83,21 +84,21 @@ int main(void)
             pricePerKg = GRADE2_PRICE;
             break;
         default:
-            printf("\nRejected: Mazie grade %d is unknown. Mazise grade mus be 1 or 2.\n", grade);
+            printf("\nRejected: Maize grade %d is unknown. Maize grade must be 1 or 2.\n", grade);
             printf("No slip is printed\n");
             return 1;
     }
 
     // Input
     // 2. Quantity in kg (range)
-    printf("Enter Quantity delivered %d to %d in kg: ", MINIMUM_QUANTITY, MAXIMUM_QUANTITY);
+    printf("Enter Quantity delivered (%d to %d in kg): ", MINIMUM_QUANTITY, MAXIMUM_QUANTITY);
     if(scanf("%d", &quantity) != 1){
-        printf("\nRejected: Quantity must be a wholenumber from 100 to 50,000kg.\n", quantity);
+        printf("\nRejected: Quantity must be a whole number from 100 to 50,000kg.\n", quantity);
         printf("No slip is printed\n");
         return 1;
     }
     if(quantity < MINIMUM_QUANTITY || quantity > MAXIMUM_QUANTITY){
-        printf("\nRejected: Quantity %d kg is out of range. Quantity must be a wholenumber from 100 to 50,000kg.\n", quantity);
+        printf("\nRejected: Quantity %d kg is out of range. Quantity must be a whole number from 100 to 50,000kg.\n", quantity);
         printf("No slip is printed.\n");
         return 1;
     }
@@ -106,7 +107,7 @@ int main(void)
     // 3. Distance zone (fixed code - we use switch)
     printf("Enter Distance zone (1 = up to 10 km, 2 = 11 to 30 km, 3 = over 30 km): ");
     if(scanf("%d", &zone) != 1){
-        printf("\nRejected: Distance zone must be a whole numbder 1, 2 or 3\n");
+        printf("\nRejected: Distance zone must be a whole number 1, 2 or 3\n");
         printf("No slip is printed\n");
         return 1;
     }
@@ -121,7 +122,7 @@ int main(void)
             deductPerKg = DEDUCT_ZONE3;
             break;
         default:
-            printf("\nRejected: Distance zone %d is unknown. Distance zone must be a whole numbder 1, 2 or 3\n", zone);
+            printf("\nRejected: Distance zone %d is unknown. Distance zone must be a whole number 1, 2 or 3\n", zone);
             printf("No slip is prined\n");
             return 1;
     }
