@@ -3,8 +3,7 @@
 ICT1202 COURSEWORK 1 - GROUP 11
 CASE 26: MAIZE BUYING SYSTEM
 PROBLEM ANALYSIS
-By: Chandiru Winnie
-Reg No: VU-BAV-2693-0234-DAY
+
 
 1. PROBLEM STATEMENT
 A produce buyer buys maize from farmers. We need a program that calculates how much money to pay a farmer for one delivery of maize. The payment depends on the grade of maize, the quantity in kg, and the distance zone the farmer came from.
