@@ -1,0 +1,31 @@
+ICT1202 CW1 CONTRIBUTION STATEMENT
+
+Name; NAGITA ZAITUN
+
+Reg No;VU-BSF-2607-4775-DAY
+
+Role;problem analyst
+
+
+
+	WHAT I DID;
+I worked on errors and validation, andexample of the correct delivery.That is;
+
+ ERRORS AND VALIDATION
+
+If any input is invalid, DO NOT print a slip or total.
+Show a rejection message that names the wrong input.
+
+- If Grade is not 1 or 2: "Rejected: Maize grade must be 1 or 2. No slip is printed."
+- If Quantity is below 100 or above 50,000: "Rejected: Quantity must be a whole number from 100 to 50,000 kg. No slip is printed."
+- If Zone is not 1, 2 or 3: "Rejected: Distance zone must be 1, 2 or 3. No slip is printed."
+
+EXAMPLE OF A CORRECT DELIVERY
+
+Grade 1, 1,200 kg, Zone 2
+Total Cost = 1,200 x 1,100 = 1,320,000 UGX
+Total Bonus = 1,200 x 50 = 60,000 UGX
+Transport Deduction = 1,200 x 20 = 24,000 UGX
+Amount Payable = 1,320,000 + 60,000 - 24,000 = 1,356,000 UGX
+
+

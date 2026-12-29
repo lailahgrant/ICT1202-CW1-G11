@@ -1,0 +1,18 @@
+CONTRIBUTION STATEMENT - ICT1202 COURSEWORK ONE
+Group: G11
+
+Name: KEMIGISA LAILAH GRANT
+Reg. number: VU-BAV-2603-0318-DAY
+Role: GROUP LEADER, DOCUMENTER AND REPOSITORY MANAGER
+
+What I produced:
+ - Created and setup the group's repository
+ - Documented the group project in files like DESIGN_DECISIONS.txt, README.txt and README.md
+ - Initiated the variables for the group's C program
+ - Ran test data for Row 1, row 7 and row 9 with screenshots in the (tests/row1_Kemigisa_Lailah_Grant.png | tests/row7_Kemigisa_Lailah_Grant.png | tests/row9_Kemigisa_Lailah_Grant.png)  
+
+My main commits:
+ 7d103c7 setup folders and starter file
+ c7c695b Add Variable declaration in C program for Case 26 Version B
+ fd328fc Final C program for Case 26 Version B
+
