@@ -1,7 +1,7 @@
 CONTRIBUTION STATEMENT - ICT1202 COURSEWORK ONE
 Group: G11
-Name: [SSEMANDA EMMANUEL]
-Reg No: [VU-BSF-2607-3940-DAY]
+Name: SSEMANDA EMMANUEL
+Reg No: VU-BSF-2607-3940-DAY
 Role: Input Validation
 
 Files Changed:
@@ -17,4 +17,7 @@ Testing Done:
 - Tested Quantity 50 -> rejected correctly
 - Tested Quantity 60000 -> rejected correctly
 - Tested Zone 4 -> rejected correctly
-- Tested Grade 1, Quantity 1000, Zone 2 -> accepted correctly
+- Tested Grade 1, Quantity 1000, Zone 2 -> accepted correctly  
+Evidence (Git Commits):
+- b430847 - Add input validation for grade, quantity, zone
+- 9ff7124 - Add contribution statement for Ssemanda Emmanuel
