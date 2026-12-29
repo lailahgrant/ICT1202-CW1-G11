@@ -7,7 +7,14 @@ File change:
 src/cw1_g11.c
 
 what i did:
-worked on maize payment slip
+worked on maize payment slip.
+modified and corrected the code to ensure the payment slip calculations and output worked well
+helped test row 4.
+put my part into the groups existing c program.
 
 test done 
 ROW 4: Grade 1, Quantity 50000, zone 3 - accepted
+
+commit ID:
+0a1751b 
+b68f57b 
