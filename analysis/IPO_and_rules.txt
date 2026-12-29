@@ -3,7 +3,7 @@
 ICT1202 COURSEWORK 1 - GROUP 11
 CASE 26: MAIZE BUYING SYSTEM
 PROBLEM ANALYSIS
-By Winnie 
+By Winnie and Zaitun 
 
 
 1. PROBLEM STATEMENT
@@ -58,9 +58,8 @@ d) Final Formula:
 Amount Payable = Total Cost + Total Bonus - Transport Deduction
 
 3. ERRORS AND VALIDATION
-If any input is invalid, DO NOT print a slip or total.
+-If any input is invalid, DO NOT print a slip or total.
 Show a rejection message that names the wrong input.
-
 - If Grade is not 1 or 2:
 "Rejected: Maize grade must be 1 or 2. No slip is printed."
 
@@ -69,4 +68,11 @@ Show a rejection message that names the wrong input.
 
 - If Zone is not 1, 2 or 3:
 "Rejected: Distance zone must be 1, 2 or 3. No slip is printed."
+
+     EXAMPLE OF A CORRECT DELIVERY
+Grade 1,1200kg, zone2
+Total coast=1200*1100=1320000UGX
+Total Bonus=1200*50=60000UGX
+Transportation Deduction= 1200*20=24000UGX
+Amount Payable=1320000+60000-24000=1356000UGX
 
