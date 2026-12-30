@@ -7,7 +7,7 @@ Client: Mubende Farmers' Maize Cooperative (a produce buyer / farmers' cooperati
 
 Repository: https://github.com/lailahgrant/ICT1202-CW1-G11  
 Final tag: cw1-final
-Commit ID: <the 40-character ID from git rev-parse cw1-final>
+3cf7162 Initial commit
 
 
 MEMBERS OF GROUP 11
