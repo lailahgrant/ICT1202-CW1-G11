@@ -5,12 +5,12 @@ Rule: price by grade, plus a bulk bonus by quantity band and a transport deducti
 Client: Mubende Farmers' Maize Cooperative (a produce buyer / farmers' cooperative)
 
 
-Repository: https://github.com/lailahgrant/ICT1202-CW1-G11 
+Repository: https://github.com/lailahgrant/ICT1202-CW1-G11  
 Final tag: cw1-final
 Commit ID: <the 40-character ID from git rev-parse cw1-final>
 
 
-MEMBERS
+MEMBERS OF GROUP 11
 NO  Name                                Registration number         Role
 1.  KEMIGISA LAILAH GRANT               VU-BAV-2603-0318-DAY        Group leader and repository manager
 2.  CHANDIRU WINNIE                     VU-BAV-2603-0234-DAY        Problem analyst 
